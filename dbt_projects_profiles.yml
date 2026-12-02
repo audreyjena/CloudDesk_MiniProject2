@@ -1,0 +1,12 @@
+clouddesk_mp2:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: ACCOUNTADMIN
+      database: ALY6600_MP2
+      schema: DBT_DEV
+      warehouse: COMPUTE_WH
+      threads: 4
